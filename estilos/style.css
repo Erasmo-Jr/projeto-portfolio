@@ -356,3 +356,30 @@ footer a:hover {
     max-height: 200px;
   }
 }
+/* Visual tecnológico estilo ENDRE */
+body {
+  background-image: radial-gradient(900px 500px at 85% -10%, rgba(77,163,255,.18), transparent 60%),
+                    radial-gradient(700px 420px at -10% 20%, rgba(77,163,255,.10), transparent 60%);
+  background-attachment: fixed;
+}
+section#ficha, article {
+  border: 1px solid rgba(77,163,255,.18);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0,0,0,.28);
+}
+section#ficha img.foto {
+  box-shadow: 0 0 0 4px rgba(77,163,255,.25), 0 0 42px rgba(77,163,255,.45);
+}
+#projeto-container .projeto, #formacao-container .curso {
+  border-radius: 12px;
+  transition: transform .25s, border-color .25s, box-shadow .25s;
+}
+#projeto-container .projeto:hover, #formacao-container .curso:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(0,0,0,.30);
+}
+#skill-container .progresso {
+  background: linear-gradient(90deg, var(--destaque-inverso), var(--destaque));
+  box-shadow: 0 0 12px rgba(77,163,255,.55);
+}
+header { backdrop-filter: blur(10px); }
