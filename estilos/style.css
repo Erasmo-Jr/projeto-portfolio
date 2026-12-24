@@ -383,3 +383,7 @@ section#ficha img.foto {
   box-shadow: 0 0 12px rgba(77,163,255,.55);
 }
 header { backdrop-filter: blur(10px); }
+
+#contato .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
+#contato .links a { color:var(--destaque); border:1px solid var(--destaque); padding:8px 14px; border-radius:20px; text-decoration:none; font-weight:600; }
+#contato .links a:hover { background:var(--destaque-inverso); color:#fff; }
