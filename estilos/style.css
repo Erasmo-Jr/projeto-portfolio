@@ -391,3 +391,5 @@ header { backdrop-filter: blur(10px); }
 #servicos-container { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
 #servicos-container .projeto { background:var(--fundo-card); border-left:4px solid var(--destaque); border-radius:8px; padding:16px; text-align:left; }
 #servicos-container .titulo { margin-bottom:6px; }
+#servicos-container .servico { background:var(--fundo-card); border-left:4px solid var(--destaque); border-radius:12px; padding:18px; text-align:left; }
+#servicos-container .servico-info { max-width:100%; }
