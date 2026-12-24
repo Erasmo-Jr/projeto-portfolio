@@ -387,3 +387,7 @@ header { backdrop-filter: blur(10px); }
 #contato .links { display:flex; gap:10px; flex-wrap:wrap; margin-top:12px; }
 #contato .links a { color:var(--destaque); border:1px solid var(--destaque); padding:8px 14px; border-radius:20px; text-decoration:none; font-weight:600; }
 #contato .links a:hover { background:var(--destaque-inverso); color:#fff; }
+
+#servicos-container { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+#servicos-container .projeto { background:var(--fundo-card); border-left:4px solid var(--destaque); border-radius:8px; padding:16px; text-align:left; }
+#servicos-container .titulo { margin-bottom:6px; }
